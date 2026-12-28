@@ -32,4 +32,5 @@ An internal review by another AI agent rederived every step: verdict "correct", 
 * Remark added in Section 1: chromatic number and average degree alone cannot give more than log² n / log log n.
 * Wording of what Füredi et al. prove for the choice number checked at the source (their Theorem 4 bounds the maximum of the sum) and corrected; Step 2 credited to Saxton and Thomason, Section 8 (checked at the source).
 * check_bounds.py: new checks for Theorem 2 (ii) with a rejected control, and a time limit.
+* The reviewer did not read the changed parts (Theorem 2 (ii) and Theorem 1 (a) for general ε). They were rederived once by the AI agent that coordinates this work.
 * Limit found by the reviewer's mutation test: the factor 20·k²·Σ·ln(n+1) of the Main Lemma is not tested by the programs.
