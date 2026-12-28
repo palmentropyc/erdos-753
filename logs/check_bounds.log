@@ -1,0 +1,17 @@
+max of a*phi(a) = 0.480453014 at a = 0.6932; ln^2 2 = 0.480453014, ln 2 = 0.6931
+(40k^6)^(1/k) <= 50.60
+Main Lemma holds for the digit decompositions, r = 2, 3 and up to 10000 digits; least slack 17.61
+Main Lemma holds for the decompositions of [T]
+  control rejected as it must be: digits with choice numbers divided by 4
+  control rejected as it must be: k graphs with choice number n^(1/k), k = 100, n = 2^2000
+  control rejected as it must be: 0.9*log2(n) graphs with choice number 0.2*log2(n)
+Section 7: the sum log2(n)^2/4 cannot be excluded by the Main Lemma
+Theorem 2 (ii): (*) holds; numbers checked in integers, least slack on a grid 0.000000 (0 at x = 0.46), 0.000656 for x >= 0.8
+  control rejected as it must be: second weight 0.07 in place of 0.061
+  numerical evidence only: with 56 values of beta the constant is 0.2718
+  log2 n = 1000      lower bound for the sum of the choice numbers / log2(n)^2 >= 0.2151
+  log2 n = 10000     lower bound for the sum of the choice numbers / log2(n)^2 >= 0.2452
+  log2 n = 100000    lower bound for the sum of the choice numbers / log2(n)^2 >= 0.2494
+  log2 n = 1000000   lower bound for the sum of the choice numbers / log2(n)^2 >= 0.2499
+  log2 n = 100000000 lower bound for the sum of the choice numbers / log2(n)^2 >= 0.2500
+check_bounds: OK, 0.5 s

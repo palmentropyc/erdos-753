@@ -1,0 +1,7 @@
+Step 1: containers correct on 1219 graphs, all D and all independent sets
+  control: the bound D is accepted and D-1 is rejected on the 5-cycle with D = 3
+Step 2: estimate exact on 2010 triples
+  control: the same estimate with P in place of P-s+1 is false (P=12, s=4, t=6) and is rejected
+Section 5: the digit decompositions are decompositions into copies of complete r-partite graphs
+Section 5: list sizes checked (r = 3 in integers, exponents up to 399)
+check_steps: OK, 2.0 s
